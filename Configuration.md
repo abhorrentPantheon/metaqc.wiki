@@ -28,6 +28,7 @@ Pass and Fail values for each of the tests that are performed. When a test value
 
 ## Mail settings
 
+| Field | Description |
 |:-----------|:------------------------------------------------------------------------------------|
 | sender | The address that the report email is sent from, e.g. qc_reports@localdomain.tld.cc | 
 | maintainer | The address of the person who will maintain the codebase on your installation. They will be sent mail whenever the metaqc tool fails to produce a report. |

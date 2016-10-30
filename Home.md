@@ -22,7 +22,10 @@ At this point metaqc should be ready to run. You can run it by issuing: python /
 
 # How metaqc works
 
-There are three modules in metaqc: * gcqc -- which does the bulk of the work * mailer -- which sends the reports by email * picker -- the module which determines if a file needs to be processed, and if necessary calls the other two modules to do the work.
+There are three modules in metaqc: 
+* gcqc -- which does the bulk of the work 
+* mailer -- which sends the reports by email 
+* picker -- the module which determines if a file needs to be processed, and if necessary calls the other two modules to do the work.
 
 These three modules each read configuration settings from the database file.
 
